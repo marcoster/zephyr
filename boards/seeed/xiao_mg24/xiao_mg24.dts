@@ -116,12 +116,12 @@
 
 &eusart0 {
 	compatible = "silabs,eusart-spi";
+	pinctrl-0 = <&eusart0_default>;
+	pinctrl-names = "default";
 	#address-cells = <1>;
 	#size-cells = <0>;
 	clock-frequency = <4000000>;
 	cs-gpios = <&gpioc 7 GPIO_ACTIVE_LOW>;
-	pinctrl-0 = <&eusart0_default>;
-	pinctrl-names = "default";
 };
 
 &eusart1 {
